@@ -1,0 +1,21 @@
+Alice Smith
+AI Engineer | Python Developer
+
+Summary:
+Experienced AI practitioner with 5 years of experience building scalable ML solutions.
+
+Skills:
+- Languages: Python, SQL, C++
+- AI/ML: TensorFlow, PyTorch, Scikit-learn, NLP, Computer Vision, spaCy, Hugging Face
+- Data: Pandas, NumPy, Matplotlib
+- Web: Flask, FastAPI
+- DevOps: Docker, Kubernetes, AWS, Git, CI/CD, Linux
+
+Experience:
+Senior ML Engineer at TechCorp
+- Developed a chatbot using NLP and Transformer models.
+- Optimized data pipelines using Pandas and SQL.
+- Deployed models on AWS using Docker containers.
+
+Education:
+M.S. in Computer Science, Stanford University

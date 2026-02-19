@@ -1,0 +1,19 @@
+Charlie Brown
+Graphic Designer
+
+Summary:
+Creative designer with a passion for branding and UI/UX design.
+
+Skills:
+- Design Tools: Adobe Photoshop, Illustrator, InDesign, Figma, Sketch
+- Web: HTML, CSS, Basic JavaScript
+- Soft Skills: Creativity, Time Management, Collaboration
+
+Experience:
+Graphic Designer at CreativeStudio
+- Designed marketing materials for social media campaigns.
+- Created branding guidelines for startups.
+- Collaborated with web developers on UI designs.
+
+Education:
+B.A. in Graphic Design, Art Institute

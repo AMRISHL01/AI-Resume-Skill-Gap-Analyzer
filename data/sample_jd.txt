@@ -1,0 +1,17 @@
+Job Title: Senior AI Engineer
+
+Responsibilities:
+- Design and implement Machine Learning and NLP models.
+- Work with large datasets using Pandas and NumPy.
+- Develop REST APIs using FastAPI or Flask.
+- Deploy models to AWS cloud infrastructure.
+- Collaborate with the team using Git and Jira.
+
+Requirements:
+- Strong proficiency in Python and SQL.
+- Experience with Deep Learning frameworks like TensorFlow or PyTorch.
+- Knowledge of NLP libraries such as spaCy, NLTK, or Hugging Face.
+- Familiarity with Containerization (Docker, Kubernetes).
+- Good understanding of CI/CD pipelines.
+- Bachelor's degree in Computer Science or related field.
+- Excellent problem-solving and communication skills.

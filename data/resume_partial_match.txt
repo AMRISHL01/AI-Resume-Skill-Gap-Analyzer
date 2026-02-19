@@ -1,0 +1,20 @@
+Bob Jones
+Data Analyst
+
+Profile:
+Data enthusiast looking to transition into AI Engineering. Strong background in statistics and data visualization.
+
+Skills:
+- Programming: Python, R, SQL
+- Libraries: Pandas, NumPy, Matplotlib, Seaborn
+- Tools: Excel, Tableau, Power BI, Jupyter Notebooks
+- Soft Skills: Communication, Teamwork, Presentation
+
+Experience:
+Data Analyst at DataViz Inc.
+- Analyzed sales data using Python and Excel.
+- Created interactive dashboards in Tableau.
+- Automating reporting scripts using Python.
+
+Education:
+B.S. in Statistics, University of California
